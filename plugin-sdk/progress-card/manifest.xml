@@ -1,0 +1,2 @@
+<plugin api="1" id="progress-card" name="今日晴报" version="1.0.0" kind="integration"
+        permissions="card" events="startup,dayChanged,checked,unchecked"/>

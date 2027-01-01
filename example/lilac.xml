@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin id="lilac" name="丁香" base="0"
+      font="Microsoft YaHei UI" radius="14"
+      paper="#F7F5FC" hero="#ECE6FF" card="#FFFFFF"
+      ink="#302349" muted="#665779"
+      accent="#7042A7" onAccent="#FFFFFF"
+      tint="#ECE3FA" line="#D9CEEB" good="#18705D"/>

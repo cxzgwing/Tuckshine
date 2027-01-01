@@ -1,0 +1,31 @@
+# Local builds, generated previews and test output
+bin/
+obj/
+dist/
+checks/
+*.exe
+*.pdb
+*.dll
+*.zip
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+.vs/
+__pycache__/
+*.py[cod]
+/galleryqa/cards/
+/calendar-data/cache/
+/tests/skin-test-*/
+/icon/生成结果/
+/plugins/
+
+# Local Tuckshine user data
+journal*.xml*
+journal*.changes*
+cache-folder.txt
+migration.done
+plugin-grants*.txt
+Thumbs.db
+.DS_Store

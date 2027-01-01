@@ -1,0 +1,2 @@
+<plugin api="1" id="weekly-svg" name="七日时光" version="1.0.0" kind="export" format="svg"
+        permissions="history,theme,reading" historyDays="7"/>
