@@ -84,3 +84,6 @@ C:\Users\username\AppData\Local\Tuckshine\
 **将 `username` 替换为自己的 Windows 用户名。** 也可以在资源管理器地址栏输入 `%LOCALAPPDATA%\Tuckshine` 打开默认目录。上面的文件会按需生成。已有账本沿用原文件名，备份时请保留完整的一组文件。
 
 在「设置」中可打开当前缓存文件夹。更换目录时，可以迁移原数据、先导出 ZIP 备份或直接切换。切换后，原目录仍保留，两处数据不会自动同步。备份未加密，包含计划和私人备注，请妥善保存。
+
+## 博客地址
+https://blog.csdn.net/qq_36533690/article/details/173378927
